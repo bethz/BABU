@@ -325,30 +325,30 @@ svg { filter: drop-shadow(0 4px 12px rgba(0,0,0,0.1)); }
   <h2>Get BABU</h2>
   <p><strong><a href="https://github.com/bethz/babu-landing">Open the BABU GitHub repository</a></strong> to download the skill, review the sample report, report an issue, or suggest an improvement.</p>
 
-  <h2>Installation</h2>
+  <h2>Start Here</h2>
+  <p>You do not need Git or a cloned repository to use BABU.</p>
+  <ol>
+    <li><strong>Download the skill.</strong> Open <a href="https://github.com/bethz/babu-landing/blob/master/SKILL.md">SKILL.md on GitHub</a> and choose <strong>Download raw file</strong>, or copy the file contents and save them as <code>SKILL.md</code>.</li>
+    <li><strong>Ask your agent to set it up.</strong> Say:<br><code>Set this up as a BABU skill from the attached SKILL.md file. Use it whenever I ask for communication coaching, meeting feedback, executive-presence evaluation, or a BABU report.</code></li>
+    <li><strong>Try it.</strong> Say:<br><code>Run BABU on my last two weeks of meetings. Use only meetings with transcripts that I am authorized to access. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.</code></li>
+  </ol>
+  <p>If BABU helps you, please <a href="https://github.com/bethz/babu-landing/stargazers"><strong>star the repository</strong></a> so others can discover it.</p>
+
+  <h2>Clone It — If You Can</h2>
+  <p>Downloading <code>SKILL.md</code> is enough to get started. Cloning is optional, but it helps GitHub show that people are using and improving the project:</p>
+  <pre><code>git clone https://github.com/bethz/babu-landing.git
+cd babu-landing</code></pre>
+
+  <h2>Installation from a Clone</h2>
 
   <h3># Windows</h3>
-  <ol>
-    <li>Login to GitHub</li>
-    <li>Clone this repo</li>
-    <li>Copy SKILL.md to your skills folder:</li>
-  </ol>
   <pre><code>Copy-Item SKILL.md "$env:USERPROFILE\.copilot\skills\babu\"</code></pre>
 
-  <p style="margin-top: 12px;"><a href="https://github.com/bethz/babu-landing/blob/master/SKILL.md">Download SKILL.md directly from GitHub.</a></p>
-
   <h3 style="margin-top: 20px;"># macOS / Linux</h3>
-  <ol>
-    <li>Login to GitHub</li>
-    <li>Clone this repo</li>
-    <li>Copy SKILL.md to your skills folder:</li>
-  </ol>
   <pre><code>mkdir -p ~/.copilot/skills/babu
 cp SKILL.md ~/.copilot/skills/babu/</code></pre>
 
-  <p style="margin-top: 12px;"><a href="https://github.com/bethz/babu-landing/blob/master/SKILL.md">Download SKILL.md directly from GitHub.</a></p>
-
-  <p style="margin-top: 16px;">Start a new Copilot CLI session. BABU will be available automatically.</p>
+  <p style="margin-top: 16px;">Start a new Copilot CLI session after installation so it can recognize the new skill.</p>
 
   <h2>Requirements</h2>
   <ul>

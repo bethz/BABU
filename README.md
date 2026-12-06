@@ -8,40 +8,37 @@ BABU is a growth tool—not a performance score. It grounds coaching in the spea
 **Skill:** [`SKILL.md`](SKILL.md)  
 **Sample report:** [`examples/sample-report.md`](examples/sample-report.md)
 
-## What BABU evaluates
+## Start Here
 
-1. Power Language
-2. Specificity
-3. Tense Orientation
-4. Speaking Dynamics
-5. Influence and Framing
-6. Executive Presence
-7. CEO vs. CTO Voice
-8. Audience Calibration
-9. Behavioral Awareness
+You do not need Git or a cloned repository to use BABU.
 
-It also performs a 13-pattern behavioral scan, tracks progress over time, and creates a mandatory “What I Say / What I Could Say” reframe table.
+1. **Download the skill:** Open [`SKILL.md`](SKILL.md), select **Download raw file** or copy its contents, and save it as `SKILL.md`.
+2. **Ask your agent to install it:** Paste this request into the agent you use:
 
-## Requirements
+   ```text
+   Set this up as a BABU skill from the attached SKILL.md file. Use it whenever I ask for communication coaching, meeting feedback, executive-presence evaluation, or a BABU report.
+   ```
 
-- An AI assistant that supports skill or instruction files
-- Authorized access to meeting transcripts, such as Microsoft 365 Copilot or WorkIQ
-- At least 3–5 transcripted meetings across varied contexts for a useful baseline
+3. **Try BABU:**
 
-BABU does not add access to meeting data. If transcripts are unavailable, the assistant should say so rather than reconstructing dialogue.
+   ```text
+   Run BABU on my last two weeks of meetings. Use only meetings with transcripts that I am authorized to access. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
+   ```
 
-## Install
+4. **Start a fresh agent session** if the assistant does not recognize the new skill immediately.
 
-### Copilot-style skill folders
+If you find BABU useful, please **star the repository** so others can discover it.
 
-Clone the repository:
+## Clone It — If You Can
+
+Downloading `SKILL.md` is enough to get started. Cloning the repository is optional, but it is helpful because GitHub can show that people are using and improving the project.
 
 ```sh
 git clone https://github.com/bethz/babu-landing.git
 cd babu-landing
 ```
 
-Copy the skill into your assistant's skill folder.
+After cloning, copy the skill into your assistant's skill folder. For Copilot-style installations:
 
 **macOS / Linux**
 
@@ -57,17 +54,29 @@ New-Item -ItemType Directory -Force "$env:USERPROFILE\.copilot\skills\babu"
 Copy-Item SKILL.md "$env:USERPROFILE\.copilot\skills\babu\"
 ```
 
-Restart or reset the assistant session after installation. Other assistants can use `SKILL.md` as an instruction file in their preferred skills mechanism.
+## Requirements
 
-## Try it
+- An AI assistant that supports skill or instruction files
+- Authorized access to meeting transcripts, such as Microsoft 365 Copilot or WorkIQ
+- At least 3–5 transcripted meetings across varied contexts for a useful baseline
 
-After installation, ask:
+BABU does not add access to meeting data. If transcripts are unavailable, the assistant should say so rather than reconstructing dialogue.
 
-```text
-Run BABU on my last two weeks of meetings. Use only meetings with transcripts that I am authorized to access. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
-```
+## What BABU evaluates
 
-Other useful requests:
+1. Power Language
+2. Specificity
+3. Tense Orientation
+4. Speaking Dynamics
+5. Influence and Framing
+6. Executive Presence
+7. CEO vs. CTO Voice
+8. Audience Calibration
+9. Behavioral Awareness
+
+It also performs a 13-pattern behavioral scan, tracks progress over time, and creates a mandatory “What I Say / What I Could Say” reframe table.
+
+## More ways to try it
 
 ```text
 How do I sound with my manager?
@@ -124,6 +133,8 @@ You can adapt the report cadence, score scale, transcript source, category defin
 ## Contributing
 
 Contributions are welcome. Improve the evaluation framework, report format, installation guidance, accessibility, or fictional examples. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+If BABU helps you, please **star the repository** and share it with others.
 
 ## License
 
