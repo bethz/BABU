@@ -29,30 +29,13 @@ You do not need Git or a cloned repository to use BABU.
 
 If you find BABU useful, please **star the repository** so others can discover it.
 
-## Clone It — If You Can
+## Please Star It — If You Can
 
-Downloading `SKILL.md` is enough to get started. Cloning the repository is optional, but it is helpful because GitHub can show that people are using and improving the project.
+Downloading `SKILL.md` is enough to get started and ask your agent to use it.
+If you like it, please log into Github and put a star on it so I know someone liked it.
+If you have feedback, please provide that too.
 
-```sh
-git clone https://github.com/bethz/babu-landing.git
-cd babu-landing
-```
 
-After cloning, copy the skill into your assistant's skill folder. For Copilot-style installations:
-
-**macOS / Linux**
-
-```sh
-mkdir -p ~/.copilot/skills/babu
-cp SKILL.md ~/.copilot/skills/babu/
-```
-
-**Windows PowerShell**
-
-```powershell
-New-Item -ItemType Directory -Force "$env:USERPROFILE\.copilot\skills\babu"
-Copy-Item SKILL.md "$env:USERPROFILE\.copilot\skills\babu\"
-```
 
 ## Requirements
 
