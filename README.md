@@ -2,7 +2,7 @@
 
 A communication coaching skill for AI assistants that evaluates speaking patterns, executive presence, influence, and behavioral habits from authorized meeting transcripts.
 
-BABU is a growth tool—not a performance score. It grounds coaching in the speaker's own words, celebrates strengths, and gives specific reframes to practice.
+BABU is a growth tool, not a performance score. It grounds coaching in the speaker's own words, celebrates strengths, and gives specific reframes to practice.
 
 **Website:** https://bethz.github.io/babu-landing/  
 **Skill:** [`SKILL.md`](SKILL.md)  
