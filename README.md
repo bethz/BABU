@@ -10,22 +10,27 @@ BABU is a growth tool, not a performance score. It grounds coaching in the speak
 
 ## Start Here
 
-You do not need Git or a cloned repository to use BABU.
+You do not need Git or a cloned repository to use BABU. Downloading the skill is the portable, cross-agent method.
 
-1. **Download the skill:** Open [`SKILL.md`](SKILL.md), select **Download raw file** or copy its contents, and save it as `SKILL.md`.
-2. **Ask your agent to install it:** Paste this request into the agent you use:
+1. **Download the skill.** Open [`SKILL.md`](SKILL.md), choose **Download raw file**, or copy its contents and save the file as `SKILL.md`. Keep the filename in uppercase.
+
+2. **Choose how to use it.**
+   - **One conversation:** Attach or upload `SKILL.md` to an agent and ask it to follow the file for the current chat.
+   - **Ongoing use:** Put the skill in the folder where that agent discovers skills. GitHub Copilot supports project skills under `.github/skills/babu/` or `.agents/skills/babu/`; Copilot CLI personal skills use `~/.copilot/skills/babu/` or `~/.agents/skills/babu/`. Other agents may use a different location or a UI for installing instructions.
+
+   If the agent cannot install skills, paste this request with the downloaded file:
 
    ```text
-   Set this up as a BABU skill from the attached SKILL.md file. Use it whenever I ask for communication coaching, meeting feedback, executive-presence evaluation, or a BABU report.
+   Follow the attached SKILL.md for this conversation and future requests in this chat. Use BABU whenever I ask for communication coaching, meeting feedback, executive-presence evaluation, or a BABU report.
    ```
 
-3. **Try BABU:**
+3. **Try BABU.** Confirm that the agent has authorized access to meeting transcripts or provide transcripts you are allowed to share, then say:
 
    ```text
    Run BABU on my last two weeks of meetings. Use only meetings with transcripts that I am authorized to access. Pull at least three meetings across different contexts, cite the meeting and date for every quote, and give me the complete report with reframes and practice assignments.
    ```
 
-4. **Start a fresh agent session** if the assistant does not recognize the new skill immediately.
+If a newly installed skill is not recognized immediately, start a fresh agent session. BABU’s `SKILL.md` is portable, but skill discovery and transcript access differ by agent.
 
 If you find BABU useful, please **star the repository** so others can discover it.
 
